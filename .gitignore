@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Logs and PID files
+*.log
+*.pid
+
+# OS files
+.DS_Store
+
+# IDE/editor directories
+.vscode/
+.idea/
