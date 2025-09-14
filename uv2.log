@@ -1,0 +1,35 @@
+INFO:     Started server process [41195]
+INFO:     Waiting for application startup.
+2025-09-13 22:43:43.177 | INFO     | main:lifespan:20 - 🚀 Call Center Real Time API iniciando...
+2025-09-13 22:43:43.177 | INFO     | main:lifespan:21 - 📊 Configurações:
+2025-09-13 22:43:43.177 | INFO     | main:lifespan:22 -    - Host: 0.0.0.0:8000
+2025-09-13 22:43:43.177 | INFO     | main:lifespan:23 -    - OpenAI Model: gpt-4o-realtime-preview-2024-12-17
+2025-09-13 22:43:43.177 | INFO     | main:lifespan:24 -    - Voice: alloy
+2025-09-13 22:43:43.177 | INFO     | main:lifespan:25 -    - Debug: True
+2025-09-13 22:43:43.177 | INFO     | main:lifespan:28 - ✅ Call Center Real Time API pronto!
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2025-09-13 22:43:45.937 | INFO     | agents.handoff_system:register_agent:50 - Agente Call Center Manager (manager) registrado no sistema de handoffs
+2025-09-13 22:43:45.937 | INFO     | agents.handoff_system:register_agent:50 - Agente Especialista Técnico (technical_support) registrado no sistema de handoffs
+2025-09-13 22:43:45.937 | INFO     | agents.handoff_system:register_agent:50 - Agente Especialista Financeiro (billing_support) registrado no sistema de handoffs
+2025-09-13 22:43:45.937 | INFO     | agents.handoff_system:register_agent:50 - Agente Atendente Geral (customer_service) registrado no sistema de handoffs
+2025-09-13 22:43:45.937 | INFO     | agents.handoff_system:configure_handoff_rules:63 - Regras de handoff configuradas para 4 agentes
+2025-09-13 22:43:45.937 | INFO     | enhanced_orchestrator:__init__:31 - Enhanced Orchestrator inicializado com padrões OpenAI Agents
+2025-09-13 22:43:45.937 | INFO     | enhanced_orchestrator:close:307 - Removed 0 expired contexts
+2025-09-13 22:43:45.937 | INFO     | agents.base_agent:cleanup:154 - Limpando recursos do agente Call Center Manager
+2025-09-13 22:43:45.938 | INFO     | agents.base_agent:cleanup:154 - Limpando recursos do agente Especialista Técnico
+2025-09-13 22:43:45.938 | INFO     | agents.base_agent:cleanup:154 - Limpando recursos do agente Especialista Financeiro
+2025-09-13 22:43:45.939 | INFO     | agents.base_agent:cleanup:154 - Limpando recursos do agente Atendente Geral
+2025-09-13 22:43:45.939 | INFO     | agents.handoff_system:shutdown:297 - Sistema de handoffs finalizado
+2025-09-13 22:43:45.939 | INFO     | agents.base_agent:cleanup:154 - Limpando recursos do agente Call Center Manager
+2025-09-13 22:43:45.939 | INFO     | agents.base_agent:cleanup:154 - Limpando recursos do agente Especialista Técnico
+2025-09-13 22:43:45.939 | INFO     | agents.base_agent:cleanup:154 - Limpando recursos do agente Especialista Financeiro
+2025-09-13 22:43:45.939 | INFO     | agents.base_agent:cleanup:154 - Limpando recursos do agente Atendente Geral
+2025-09-13 22:43:45.939 | INFO     | enhanced_orchestrator:close:318 - Enhanced Orchestrator finalizado
+INFO:     127.0.0.1:56766 - "GET /health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2025-09-13 22:43:46.141 | INFO     | main:lifespan:33 - 🛑 Finalizando Call Center Real Time API...
+2025-09-13 22:43:46.141 | INFO     | main:lifespan:41 - 👋 Call Center Real Time API finalizada
+INFO:     Application shutdown complete.
+INFO:     Finished server process [41195]

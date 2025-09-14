@@ -1,0 +1,17 @@
+/Users/ioannisvossos/claude-voice-help-center/main.py:238: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+/Users/ioannisvossos/claude-voice-help-center/main.py:256: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("shutdown")
+2025-09-13 17:20:23.143 | INFO     | __main__:<module>:486 - 🚀 Iniciando servidor em 0.0.0.0:8000
+INFO:     Will watch for changes in these directories: ['/Users/ioannisvossos/claude-voice-help-center']
+ERROR:    [Errno 48] Address already in use
